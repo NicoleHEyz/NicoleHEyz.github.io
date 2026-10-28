@@ -11,7 +11,7 @@ Transitioning from a background in Geology to Physical Oceanography, I have expa
 ## Education
 **[Sep.2021-present]**   **Ph.D. in Marine Science**, *School of Oceanography*, Shanghai Jiao Tong University, Shanghai, China
 
-**[Sep. 2025-present]**   **Visiting Ph.D. Researcher**, *School of Environmental Sciences*, University of East Anglia, Norwich, UK
+**[Sep. 2025-Aug.2026]**   **Visiting Ph.D. Researcher**, *School of Environmental Sciences*, University of East Anglia, Norwich, UK
      
 **[Sep.2017-Jun.2021]**   **B.S. in Geology**, *School of Ocean and Earth Science*, Tongji University, Shanghai, China
 
@@ -26,16 +26,21 @@ Transitioning from a background in Geology to Physical Oceanography, I have expa
 
 
 ## Projects
-- **[Nov.2022-present]** **Energy Transformation Processes of Subpolar Circulation and Water Masses in the Southern Ocean**      
-Energetics analysis for an anomalous event of strong eddy kinetic energy (EKE) anomalies observed in the Indian sector of the Southern Ocean, providing regional patterns of energy and characteristics of energy transformation.  
-Amis to reveal the governing mechanisms behind the extreme event by analyzing the causes of EKE anomalies and their associated anomalous poleward transport of Circumpolar Deep Water, quantifying the role of eddies.  
-Seeks to explore dynamic processes involved in deep water transport, as well as potential connections with climate variability and oceanic changes.
+- **[Nov.2022-present]** **Dynamical Coupling Between Eddy Energetics and Water-Mass Transport in the Subpolar Southern Ocean**      
+Investigated anomalous mesoscale eddy activity and its dynamical mechanisms using satellite observations, ocean reanalysis, and numerical model outputs.
+Quantified eddy–mean flow interactions and energy conversion pathways, identifying baroclinic processes driving the exceptional 2017 eddy kinetic energy anomaly.
+Revealed the links between deep-reaching eddy energetics, anomalous deep convection, and Circumpolar Deep Water (CDW) transport in the Prydz Bay region.
 ***He, Y., Zhou, M., Kang, D., & Karen J. Heywood. (2026, February). Deep Ocean Feedbacks Sustained by Eddy-Convection Coupling during the 2017 Anomalous Event off Prydz Bay. In 2026 Ocean Sciences Meeting. AGU.***  
 ***He, Y., Zhou, M., & Kang, D. (2024, February). Strong Eddy Kinetic Energy Anomaly Induced by Baroclinic Instability in the Southwest Region of the Kerguelen Plateau, East Antarctica. In 2024 Ocean Sciences Meeting. AGU.***
 
+- **[Sep.2025-present]** **Topographic Controls on Slope–Shelf Circulation and CDW Transport in the Bellingshausen Sea**      
+Combined Seaglider observations and high-resolution MITgcm simulations to investigate CDW pathways and subsurface warm-water anomalies along the Antarctic continental slope and shelf.
+Examined topographically constrained circulation, including Antarctic Slope Current variability, local recirculation, and mesoscale eddy activity.
+Quantified cross-slope heat transport and eddy–mean flow energetics, highlighting the dominant role of mean circulation and localized eddy modulation in CDW transport.
+
 - **[Mar. 2021-Jun. 2021]** **Surface Mean Currents and Eddy Kinetic Energy of the Adjacent Cosmonauts Sea Region, East Antarctica**  
  *Undergraduate Thesis Project* (Tongji University), instructed by Prof. Meng Zhou and Prof.<a href="https://mgg.tongji.edu.cn/18/cc/c22851a202956/page.htm" target="_blank"> Yanwei Zhang</a>.  
- Analyzed regional surface mean currents and eddy kinetic energy variations based on surface drifters, satellite altimetry, and reanalysis data.  
+Analyzed regional surface mean currents and eddy kinetic energy variations based on surface drifters, satellite altimetry, and reanalysis data.  
  ***Excellent Graduation Thesis of Tongji University in 2021***
 
 - **[Mar. 2019-Mar. 2021]** **Effect of Seasonal Strong Wind Field on Submarine Seismic Signals in the Northern South China Sea**  
@@ -50,11 +55,11 @@ Tested machine learning methods applied in earth data and analyzed for scientifi
 
 
 ## Conferences (presenter)
+- **[Feb. 2026]** AGU Ocean Sciences Meeting (Poster)
 - **[Jun. 2025]** 5th Forum of APECS China (Association of Polar Early Career Scientists) (Outstanding Lightning Talk Award)
 - **[Jan. 2025]** 7th Xiamen Symposium on Marine Environmental Sciences (Lightning Talk)
 - **[Oct. 2024]** 3rd International Symposium on Polar Ocean and Global Change (Poster)
 - **[May. 2024]** The 9th Young Scientist Forum of Earth Science (Talk)
-- **[Feb. 2024]** AGU Ocean Sciences Meeting (Poster)
 
 
 ## Awards
