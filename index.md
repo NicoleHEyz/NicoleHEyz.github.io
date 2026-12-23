@@ -9,7 +9,7 @@ I’m a Ph.D. candidate in Physical Oceanography at Shanghai Jiao Tong Universit
 Transitioning from a background in Geology to Physical Oceanography, I have expanded my perspective from long-term geological scientific stories to the theoretical knowledge of geophysical fluid dynamics. This interdisciplinary experience has equipped me with a comprehensive view of both Earth system science and local ocean dynamic processes.
 
 ## Education
-**[Sep.2021-present]**   **Ph.D. in Marine Science**, *School of Oceanography*, Shanghai Jiao Tong University, Shanghai, China
+**[Sep.2021-Dec.2026]**   **Ph.D. in Marine Science**, *School of Oceanography*, Shanghai Jiao Tong University, Shanghai, China
 
 **[Sep. 2025-Aug.2026]**   **Visiting Ph.D. Researcher**, *School of Environmental Sciences*, University of East Anglia, Norwich, UK
      
@@ -30,7 +30,6 @@ Transitioning from a background in Geology to Physical Oceanography, I have expa
 Investigated anomalous mesoscale eddy activity and its dynamical mechanisms using satellite observations, ocean reanalysis, and numerical model outputs.
 Quantified eddy–mean flow interactions and energy conversion pathways, identifying baroclinic processes driving the exceptional 2017 eddy kinetic energy anomaly.
 Revealed the links between deep-reaching eddy energetics, anomalous deep convection, and Circumpolar Deep Water (CDW) transport in the Prydz Bay region.
-
 ***He, Y., Zhou, M., Kang, D., & Karen J. Heywood. (2026, February). Deep Ocean Feedbacks Sustained by Eddy-Convection Coupling during the 2017 Anomalous Event off Prydz Bay. In 2026 Ocean Sciences Meeting. AGU.***  
 ***He, Y., Zhou, M., & Kang, D. (2024, February). Strong Eddy Kinetic Energy Anomaly Induced by Baroclinic Instability in the Southwest Region of the Kerguelen Plateau, East Antarctica. In 2024 Ocean Sciences Meeting. AGU.***
 
